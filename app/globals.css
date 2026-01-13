@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  body {
+    @apply font-sans text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-8 py-4 rounded-lg font-semibold text-base transition-all duration-300 inline-block;
+  }
+  
+  .btn-primary {
+    @apply bg-nm-gold text-nm-blue hover:bg-yellow-400 hover:-translate-y-0.5 hover:shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent text-white border-2 border-white hover:bg-white hover:text-nm-blue;
+  }
+  
+  .section-title {
+    @apply text-4xl font-bold text-center mb-12 text-nm-blue;
+  }
+  
+  .container {
+    @apply max-w-7xl mx-auto px-5;
+  }
+}
